@@ -1,0 +1,7 @@
+Running: xsim.dir/field_inverse_eea_tb_behav/xsimk.exe -simmode gui -wdb field_inverse_eea_tb_behav.wdb -simrunnum 0 -socket 56214
+Design successfully loaded
+Design Loading Memory Usage: 28860 KB (Peak: 28860 KB)
+Design Loading CPU Usage: 937 ms
+Simulation completed
+Simulation Memory Usage: 29956 KB (Peak: 29956 KB)
+Simulation CPU Usage: 1015 ms
